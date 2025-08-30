@@ -15,8 +15,11 @@
  Skills: Python,SQL,C++,Excel,Jupyter Notebook
 
 ## Table of Contents 
-
+- Python
+    - [Coffee Data Exploration]
 
 ## Portfolio Projects
+This sections will list the data analytics projects and giving a quick overview over it
 
-###
+### Analyzing Coffee Sales and Determining Trends
+**Code:** [`Analyzing Coffee Sales and Determining Trends`](https://github.com/JaimeRobless/portfolio-projects/blob/main/Coffee%20Data%20Exploration.ipynb)
